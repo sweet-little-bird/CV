@@ -1,5 +1,5 @@
-# Milan | Postdoctoral Researcher
-[Srdjan Lab](link-to-lab) | [LinkedIn](link) | [Google Scholar](link)
+# Milan Panth | Postdoctoral Researcher
+[Srdjan Lab](https://treefruitpathology.spes.vt.edu/people/) | [LinkedIn](https://www.linkedin.com/in/milan-k-panth/) | [Google Scholar](https://scholar.google.com/citations?user=YJybGXQAAAAJ&hl=en)
 
 ## 🛠 Skills
 * **R Stats:** `glmmTMB`, `lme4`, `emmeans`, `ggplot2`
